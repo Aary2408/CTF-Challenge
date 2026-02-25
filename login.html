@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRAITOR Forum Login</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #0e0e0e;
+      color: #e6e6e6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    .login-box {
+      background: #151515;
+      border: 1px solid #222;
+      border-radius: 8px;
+      padding: 30px 40px;
+      width: 320px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(0,0,0,0.6);
+    }
+    .logo {
+      color: #ff3b3b;
+      font-size: 28px;
+      letter-spacing: 3px;
+      margin-bottom: 5px;
+    }
+    .tagline {
+      font-size: 11px;
+      color: #888;
+      margin-bottom: 25px;
+    }
+    input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      border-radius: 4px;
+      border: 1px solid #333;
+      background: #0e0e0e;
+      color: #e6e6e6;
+      margin-bottom: 15px;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 4px;
+      background: #8b0000;
+      color: #fff;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #a30000;
+    }
+    .hint {
+      font-size: 11px;
+      color: #666;
+      margin-top: 12px;
+    }
+  </style>
+  <script>
+    function login() {
+      var name = document.getElementById('username').value;
+      if (name.toLowerCase() === 'whiterabbit_77') {
+        window.location.href = 'forum.html';
+      } else {
+        alert('Access denied.');
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="login-box">
+    <div class="logo">TRAITOR</div>
+    <div class="tagline">Private Discussion Board</div>
+    <input type="text" id="username" placeholder="Enter your name">
+    <button onclick="login()">Enter</button>
+    <div class="hint">Authorized members only</div>
+  </div>
+</body>
+</html>
